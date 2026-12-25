@@ -77,6 +77,13 @@ export function TweetStudio() {
   const [hydrated, setHydrated] = useState(false);
 
   const captureRef = useRef<HTMLDivElement | null>(null);
+  const heroInputRef = useRef<HTMLInputElement | null>(null);
+
+  useEffect(() => {
+    if (!hasTweet) {
+      heroInputRef.current?.focus();
+    }
+  }, [hasTweet]);
 
   const notify = useCallback(
     (type: ToastMessage["type"], text: string) => {
@@ -402,12 +409,12 @@ export function TweetStudio() {
 
               <form onSubmit={handleHeroFetch} className="mt-6 space-y-3">
                 <input
+                  ref={heroInputRef}
                   type="url"
                   dir="ltr"
                   value={heroUrl}
                   onChange={(e) => setHeroUrl(e.target.value)}
                   placeholder="https://x.com/username/status/123456789"
-                  autoFocus
                   className="w-full rounded-2xl border border-[#2f3336] bg-black px-4 py-3.5 text-sm text-[#e7e9ea] placeholder:text-[#71767b] focus:border-[#1d9bf0] focus:outline-none focus:ring-2 focus:ring-[#1d9bf0]/25"
                 />
 

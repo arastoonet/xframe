@@ -27,7 +27,10 @@ export default function RootLayout({
           crossOrigin="anonymous"
         />
       </head>
-      <body className="font-ui antialiased selection:bg-sky-500/20 selection:text-sky-600 dark:selection:text-sky-300">
+      <body
+        suppressHydrationWarning
+        className="font-ui antialiased selection:bg-sky-500/20 selection:text-sky-600 dark:selection:text-sky-300"
+      >
         {children}
       </body>
     </html>
