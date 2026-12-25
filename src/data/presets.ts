@@ -1,0 +1,272 @@
+import {
+  BackgroundPreset,
+  CardThemeOption,
+  ExportSettings,
+  FontOption,
+  StyleSettings,
+  TweetData,
+  TypographySettings,
+} from "@/types/tweet";
+
+export const EMPTY_TWEET: TweetData = {
+  name: "",
+  handle: "",
+  avatarUrl: "",
+  verified: "none",
+  text: "",
+  mediaUrl: "",
+  mediaAlt: "",
+  dateTime: "",
+  metrics: null,
+  quotedTweet: null,
+  visibility: {
+    timestamp: true,
+    xLogo: true,
+  },
+};
+
+export const DEFAULT_STYLE_SETTINGS: StyleSettings = {
+  theme: "classic-light",
+  backgroundMode: "preset",
+  backgroundPresetId: "aurora",
+  solidColor: "#0f172a",
+  gradientStart: "#3b82f6",
+  gradientEnd: "#9333ea",
+  gradientAngle: 135,
+  padding: 56,
+  borderRadius: 20,
+  shadowIntensity: 45,
+  cardWidth: 560,
+  aspectRatio: "auto",
+  accentColor: "#1d9bf0",
+  showWatermark: false,
+};
+
+export const DEFAULT_TYPOGRAPHY_SETTINGS: TypographySettings = {
+  fontFamily: "vazirmatn",
+  direction: "auto",
+  fontSize: 18,
+  lineHeight: 1.75,
+  fontWeight: 400,
+};
+
+export const DEFAULT_EXPORT_SETTINGS: ExportSettings = {
+  scale: 2,
+  format: "png",
+};
+
+export const CARD_THEMES: CardThemeOption[] = [
+  {
+    id: "classic-light",
+    labelFa: "کلاسیک روشن",
+    labelEn: "Classic Light",
+    previewBg: "#ffffff",
+    previewBorder: "#e2e8f0",
+    previewText: "#0f172a",
+  },
+  {
+    id: "dim",
+    labelFa: "تیره (Dim)",
+    labelEn: "Dim",
+    previewBg: "#15202b",
+    previewBorder: "#38444d",
+    previewText: "#f7f9f9",
+  },
+  {
+    id: "lights-out",
+    labelFa: "مشکی مطلق",
+    labelEn: "Lights Out",
+    previewBg: "#000000",
+    previewBorder: "#2f3336",
+    previewText: "#e7e9ea",
+  },
+  {
+    id: "glassmorphism",
+    labelFa: "شیشه‌ای",
+    labelEn: "Glass",
+    previewBg: "rgba(255,255,255,0.62)",
+    previewBorder: "rgba(255,255,255,0.7)",
+    previewText: "#0f172a",
+  },
+  {
+    id: "minimal",
+    labelFa: "مینیمال",
+    labelEn: "Minimal",
+    previewBg: "#fcfcfd",
+    previewBorder: "#d4d4d8",
+    previewText: "#18181b",
+  },
+  {
+    id: "neo-brutalist",
+    labelFa: "نئوبروتالیست",
+    labelEn: "Brutalist",
+    previewBg: "#fefce8",
+    previewBorder: "#0f172a",
+    previewText: "#0f172a",
+  },
+  {
+    id: "gradient-card",
+    labelFa: "گرادیانت نرم",
+    labelEn: "Gradient",
+    previewBg: "linear-gradient(145deg, #f8fafc 0%, #eef2ff 55%, #f5f3ff 100%)",
+    previewBorder: "#e0e7ff",
+    previewText: "#0f172a",
+  },
+];
+
+export const BACKGROUND_PRESETS: BackgroundPreset[] = [
+  {
+    id: "aurora",
+    labelFa: "شفق آبی",
+    labelEn: "Aurora",
+    category: "mesh",
+    css: "radial-gradient(at 0% 0%, #38bdf8 0px, transparent 55%), radial-gradient(at 100% 0%, #818cf8 0px, transparent 50%), radial-gradient(at 100% 100%, #c084fc 0px, transparent 55%), radial-gradient(at 0% 100%, #2dd4bf 0px, transparent 55%), #0f172a",
+  },
+  {
+    id: "sunset",
+    labelFa: "غروب",
+    labelEn: "Sunset",
+    category: "gradient",
+    css: "linear-gradient(135deg, #fb7185 0%, #f59e0b 52%, #facc15 100%)",
+  },
+  {
+    id: "ocean",
+    labelFa: "اقیانوس",
+    labelEn: "Ocean",
+    category: "gradient",
+    css: "linear-gradient(135deg, #0ea5e9 0%, #2563eb 50%, #4f46e5 100%)",
+  },
+  {
+    id: "emerald",
+    labelFa: "زمردی",
+    labelEn: "Emerald",
+    category: "gradient",
+    css: "linear-gradient(135deg, #10b981 0%, #0d9488 50%, #0369a1 100%)",
+  },
+  {
+    id: "peach-pastel",
+    labelFa: "هلویی پاستلی",
+    labelEn: "Peach",
+    category: "pastel",
+    css: "linear-gradient(135deg, #fde68a 0%, #fecdd3 55%, #e9d5ff 100%)",
+  },
+  {
+    id: "lavender-mist",
+    labelFa: "یاسی ملایم",
+    labelEn: "Lavender",
+    category: "pastel",
+    css: "radial-gradient(at 20% 20%, #e0e7ff 0px, transparent 60%), radial-gradient(at 80% 80%, #fce7f3 0px, transparent 60%), linear-gradient(135deg, #f5f3ff 0%, #eff6ff 100%)",
+  },
+  {
+    id: "midnight",
+    labelFa: "نیمه‌شب",
+    labelEn: "Midnight",
+    category: "mesh",
+    css: "radial-gradient(at 15% 20%, rgba(56,189,248,0.35) 0px, transparent 50%), radial-gradient(at 85% 80%, rgba(168,85,247,0.35) 0px, transparent 50%), linear-gradient(135deg, #020617 0%, #0f172a 100%)",
+  },
+  {
+    id: "rose-plum",
+    labelFa: "رز و آلو",
+    labelEn: "Rose Plum",
+    category: "gradient",
+    css: "linear-gradient(135deg, #ec4899 0%, #8b5cf6 55%, #3b82f6 100%)",
+  },
+  {
+    id: "obsidian",
+    labelFa: "ذغالی",
+    labelEn: "Obsidian",
+    category: "solid",
+    css: "#18181b",
+  },
+  {
+    id: "cloud",
+    labelFa: "ابری روشن",
+    labelEn: "Cloud",
+    category: "solid",
+    css: "#e2e8f0",
+  },
+  {
+    id: "slate-blue",
+    labelFa: "سرمه‌ای مات",
+    labelEn: "Slate Blue",
+    category: "solid",
+    css: "#1e293b",
+  },
+  {
+    id: "warm-sand",
+    labelFa: "شنی گرم",
+    labelEn: "Warm Sand",
+    category: "pastel",
+    css: "linear-gradient(135deg, #f5f0e6 0%, #e7dfd1 100%)",
+  },
+];
+
+export const FONT_OPTIONS: FontOption[] = [
+  {
+    id: "vazirmatn",
+    labelFa: "وزیرمتن",
+    labelEn: "Vazirmatn",
+    familyCss: "var(--font-vazirmatn), Vazirmatn, sans-serif",
+    sampleText: "زیبایی سادگی در تایپوگرافی",
+    badge: "CDN",
+  },
+  {
+    id: "estedad",
+    labelFa: "استعداد",
+    labelEn: "Estedad",
+    familyCss: "'Estedad', var(--font-vazirmatn), sans-serif",
+    sampleText: "خوانا، مدرن و متوازن",
+    badge: "CDN",
+  },
+  {
+    id: "arad",
+    labelFa: "آراد",
+    labelEn: "Arad",
+    familyCss: "'Arad', var(--font-vazirmatn), sans-serif",
+    sampleText: "فونت فارسی آراد (محلی)",
+    isLocal: true,
+    badge: "Local",
+  },
+  {
+    id: "lalezar",
+    labelFa: "لاله‌زار",
+    labelEn: "Lalezar",
+    familyCss: "var(--font-lalezar), Lalezar, sans-serif",
+    sampleText: "تیترهای نمایشی و قدرتمند",
+    badge: "CDN",
+  },
+  {
+    id: "markazi",
+    labelFa: "مرکزی تکست",
+    labelEn: "Markazi Text",
+    familyCss: "var(--font-markazi), 'Markazi Text', serif",
+    sampleText: "حس‌وحال کتابی و ادبی",
+    badge: "CDN",
+  },
+  {
+    id: "noto-arabic",
+    labelFa: "نوتو سنس عربی",
+    labelEn: "Noto Sans Arabic",
+    familyCss: "var(--font-noto-arabic), 'Noto Sans Arabic', sans-serif",
+    sampleText: "کلاسیک و خوانا برای وب",
+    badge: "CDN",
+  },
+  {
+    id: "inter",
+    labelFa: "اینتر / سیستم",
+    labelEn: "Inter / System Sans",
+    familyCss: "var(--font-inter), Inter, system-ui, -apple-system, sans-serif",
+    sampleText: "Clean English typography",
+    badge: "EN",
+  },
+];
+
+export const ACCENT_COLORS = [
+  "#1d9bf0",
+  "#0ea5e9",
+  "#6366f1",
+  "#8b5cf6",
+  "#ec4899",
+  "#10b981",
+  "#f59e0b",
+];
