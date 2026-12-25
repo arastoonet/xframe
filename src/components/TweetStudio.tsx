@@ -464,6 +464,19 @@ export function TweetStudio() {
               </p>
             </>
           )}
+
+          <footer className="mt-8 text-center text-[12px] text-[#71767b]">
+            ساخته شده توسط{" "}
+            <a
+              href="https://arastoo.net"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-semibold text-[#e7e9ea] transition hover:text-[#1d9bf0] hover:underline"
+            >
+              ارسطو
+            </a>{" "}
+            و <span className="font-medium text-[#e7e9ea]">Gemini</span>
+          </footer>
         </section>
       </main>
 
